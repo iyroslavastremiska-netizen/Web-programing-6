@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Резюме | Стремінська Ярослава</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ══ МОДАЛЬНЕ ВІКНО ФОРМИ ══════════════════════════════════════ -->
+    <div id="contactModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-card">
+
+            <button id="closeModal" class="modal-close" aria-label="Закрити">&#x2715;</button>
+
+            <div class="modal-header">
+                <span class="modal-tag">Зворотний зв'язок</span>
+                <h2 id="modal-title" class="modal-title">Зв'яжіться зі мною</h2>
+                <p class="modal-subtitle">Будь ласка, заповніть форму нижче.</p>
+            </div>
+
+            <form id="contact-form" novalidate>
+                <div class="modal-fields">
+                    <div class="mfield">
+                        <input type="text"  id="name"    name="name"    placeholder="Ваше ім'я"       autocomplete="name">
+                    </div>
+                    <div class="mfield">
+                        <input type="email" id="email"   name="email"   placeholder="Ваш Email"       autocomplete="email">
+                    </div>
+                    <div class="mfield">
+                        <input type="text"  id="subject" name="subject" placeholder="Тема повідомлення">
+                    </div>
+                    <div class="mfield">
+                        <textarea id="message" name="message" rows="4" placeholder="Ваше повідомлення"></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" id="submit-btn">
+                    <span id="btn-text">Надіслати</span>
+                    <span id="btn-spinner" class="spinner hidden" aria-hidden="true"></span>
+                </button>
+
+                <div id="form-status" class="form-status hidden" role="alert" aria-live="polite"></div>
+            </form>
+
+        </div>
+    </div>
+
+    <!-- ══ ОСНОВНИЙ САЙТ ═════════════════════════════════════════════ -->
+    <div class="resume-container">
+
+        <header class="header-section">
+            <button id="theme-toggle" type="button" aria-label="Переключити тему">
+                <span id="theme-toggle-text">Нічний режим</span>
+            </button>
+
+            <h1>Стремінська Ярослава</h1>
+            <p class="subtitle">Студентка кафедри Кібербезпеки &nbsp;·&nbsp; Національний університет «Львівська політехніка»</p>
+
+            <div class="contact-info">
+                <span>Львів, Україна</span>
+                <span class="bullet">•</span>
+                <a href="mailto:iyroslavastremiska@gmail.com">iyroslavastremiska@gmail.com</a>
+                <span class="bullet">•</span>
+                <a href="https://github.com/iyroslavastremiska-netizen" target="_blank" rel="noreferrer">
+                    github.com/iyroslavastremiska-netizen
+                </a>
+            </div>
+        </header>
+
+        <main class="main-content">
+
+            <section class="section-block">
+                <div class="section-title">
+                    <div class="accent-line"></div>
+                    <h2>Про себе</h2>
+                </div>
+                <p class="description-text">
+                    Вмотивована студентка спеціальності «Кібербезпека», яка активно цікавиться мережевою безпекою, захистом інформації та тестуванням на проникнення. Прагну розвивати практичні навички в аналізі вразливостей та побудові захищених систем. Швидко навчаюся й готова до вирішення складних технічних завдань.
+                </p>
+            </section>
+
+            <section class="section-block">
+                <div class="section-title">
+                    <div class="accent-line"></div>
+                    <h2>Освіта</h2>
+                </div>
+                <div class="info-card">
+                    <div class="card-header">
+                        <h3>Національний університет «Львівська політехніка»</h3>
+                        <span class="date-badge">2023 — теперішній час</span>
+                    </div>
+                    <p class="specialty-text">Спеціальність: Кібербезпека та захист інформації</p>
+                    <p class="description-text">
+                        Здобуваю базові та профільні знання у сферах криптографії, безпеки операційних систем, архітектури комп'ютерних мереж.
+                    </p>
+                </div>
+            </section>
+
+            <section class="section-block">
+                <div class="section-title">
+                    <div class="accent-line"></div>
+                    <h2>Досвід роботи та проєктна діяльність</h2>
+                </div>
+                <div class="info-card">
+                    <div class="card-header">
+                        <h3>Навчальні та індивідуальні проєкти</h3>
+                        <span class="date-badge">2025 — 2026</span>
+                    </div>
+                    <ul class="projects-list">
+                        <li>Налаштування та конфігурація захищених локальних мереж із використанням віртуалізацій та міжмережевих екранів.</li>
+                        <li>Аналіз безпеки веб-ресурсів та дослідження вразливостей за допомогою інструментів Kali Linux.</li>
+                        <li>Дослідження роботи криптографічних протоколів та алгоритмів розподілу секретів у межах курсових робіт.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section-block">
+                <div class="section-title">
+                    <div class="accent-line"></div>
+                    <h2>Технічні навички</h2>
+                </div>
+                <div class="skills-grid">
+                    <span class="skill-badge">Network Security</span>
+                    <span class="skill-badge">ACL / DMZ</span>
+                    <span class="skill-badge">TCP/IP</span>
+                    <span class="skill-badge">Linux (Kali, Ubuntu)</span>
+                    <span class="skill-badge">VirtualBox</span>
+                    <span class="skill-badge">Git</span>
+                    <span class="skill-badge">Python</span>
+                    <span class="skill-badge">HTML5 &amp; CSS3</span>
+                    <span class="skill-badge">Cryptography</span>
+                    <span class="skill-badge">Node.js</span>
+                    <span class="skill-badge">Koa.js</span>
+                </div>
+            </section>
+
+            <section class="section-block">
+                <div class="section-title">
+                    <div class="accent-line"></div>
+                    <h2>Відгуки попередніх роботодавців</h2>
+                </div>
+                <div id="comments-container" class="comments-list">
+                    <p class="loading-text">Завантаження відгуків…</p>
+                </div>
+            </section>
+
+            <!-- Лог запитів -->
+            <section class="section-block" id="contact-section">
+                <div class="section-title">
+                    <div class="accent-line"></div>
+                    <h2>Лог запитів форми</h2>
+                </div>
+                <div class="request-log" id="request-log">
+                    <p class="log-title">Записи з'являться після відправки форми</p>
+                    <ul id="log-list">
+                        <li class="log-empty">Ще жодного запиту…</li>
+                    </ul>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer-section">
+            <p class="copyright">&copy; 2026 Стремінська Ярослава &nbsp;·&nbsp; Лабораторна робота №6</p>
+            <div id="system-info-box" class="system-box hidden">
+                <p class="system-title">Дані системи з localStorage:</p>
+                <div id="system-info-content" class="system-grid"></div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
